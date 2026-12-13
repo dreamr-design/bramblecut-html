@@ -48,6 +48,8 @@ Open `index.html` in a browser, or upload the folder to any static host. Edit th
 - `/contact/` Write to the farm
 - `/blog/` Farm notes
 
+The pages show the email address support@dreamr.design: replace it with your own.
+
 ## Settings
 
 - `chatsy_agent_id`: Chatsy agent id. Create a free AI chat agent at https://chatsy.ai, paste its id here, and a chat button appears on every page. Leave empty for no chat button.
